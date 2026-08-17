@@ -1,0 +1,41 @@
+metric	value	unit	description	source_stage
+DepMap release	DepMap Public 26Q1	release	Release used for all public analyses	data acquisition
+Model records	2154	models	Rows in Model.csv (49 columns)	data acquisition
+CRISPR models	1208	models	Models with CRISPR gene-effect data	harmonization
+Dependency genes (CRISPR)	18531	genes	Genes in CRISPRGeneEffect	harmonization
+Eligible genes (phase-1 scan)	17931	genes	Genes passing phase-1 eligibility filters	phase1 genome scan
+High-priority mutation records	7348	mutation records	Records passing the strict five-layer filter	mutation anchors
+Models with anchors	1043	models	Models carrying >=1 high-priority anchor	mutation anchors
+Anchor features	1233	anchor features	Distinct anchor features before testing	mutation anchors
+Tested anchor features	109	anchor features	Anchors with MUT n >= 5	driver-context scan
+Tested pathway features	6	pathway features	Pathway-level alteration features	driver-context scan
+ARID1A-loss models (all)	175	models	Baseline LOF evidence in 2,154 Model records	ARID1A status
+ARID1A-WT models (all)	1149	models	Strict wild type	ARID1A status
+ARID1A case-study cohort	829	models	126 loss + 703 WT with complete status/CRISPR/lineage	ARID1A phase3
+ARID1B dependency shift	-0.2494	gene effect	mean_loss - mean_WT (ARID1B)	ARID1A phase3
+ARID1B Welch FDR	1.17e-09	q-value	BH-FDR of Welch p across 99 genes	ARID1A phase3
+ARID1B lineage-adjusted beta	-0.2590	gene effect per loss	OLS coefficient with lineage dummies	ARID1A phase3
+ARID1B lineage-adjusted FDR	6.56e-29	q-value	BH-FDR of lineage-adjusted p	ARID1A phase3
+ARID1B lineage consistency	12/12	lineages	Lineages with negative dependency delta	ARID1A phase3
+BRD2 dependency shift	-0.1676	gene effect	mean_loss - mean_WT (BRD2)	ARID1A phase3
+ARID2 dependency shift	-0.1399	gene effect	mean_loss - mean_WT (ARID2)	ARID1A phase3
+EZH2 Welch FDR	0.577	q-value	Positive control not significant after FDR	ARID1A phase3
+KEAP1 Welch FDR	0.290	q-value	Positive control not significant after FDR	ARID1A phase3
+GFPT1 Welch FDR	0.271	q-value	Positive control not significant after FDR	ARID1A phase3
+BRD4 x Breast interaction	-0.6388 (FDR 0.0161)	interaction beta	Validated positive control in phase 4	ARID1A phase4
+HDAC1 x Ovary/Fallopian Tube interaction	-0.3991 (FDR 0.0192)	interaction beta	Tentative with caveat (literature tension)	ARID1A phase4
+ARID2 x Lymphoid interaction FDR	0.0684	q-value	Interaction did not meet the prespecified FDR threshold (0.05); source evidence tier: borderline_not_significant	ARID1A phase4
+Phase-5 network pairs	4851	gene pairs	All pairs of the 99-gene panel tested	ARID1A phase5
+Phase-5 significant pairs	0	gene pairs	Pairs passing FDR<0.10 with deltaR>0	ARID1A phase5
+MSI -> WRN shift (phase-1)	-0.7180	gene effect	MSI minus non-MSI/MSS proxy mean; Welch p 5.7e-09; FDR 4.87e-06	phase1 (initial, superseded)
+WRN adjusted model beta (phase-1)	-0.6969 (95% CI -1.1205..-0.2734)	gene effect	Lineage + WRN expression + CNV; HC3; p 0.00126; n=247	phase1 (initial, superseded)
+IDH2 -> WRN raw effect	1.0553	dependency strength	Welch p 0.0227; Mann-Whitney p 0.000276; n=11 vs 1032	IDH2-WRN-MSI audit
+IDH2 -> WRN after MSI removal	0.2661	dependency strength	Welch p 0.266; n=6 vs 962; signal not retained	IDH2-WRN-MSI audit
+BRCA2 -> TIMM17A raw effect	0.3239	dependency strength	Welch p 0.0280; n=29 vs 1014	BRCA2-TIMM17A audit
+BRCA2 -> TIMM17A after MSI removal	-0.0668	dependency strength	Welch p 0.383; n=12 vs 956; signal not retained	BRCA2-TIMM17A audit
+Axis-flow rows (source-verified)	195,787	cell-line x mechanism rows	54 columns; 5355 needed genes	axis-flow table
+Direct source mismatches (sampled)	0	mismatches	300 sampled rows per field, 5 fields	axis-flow source verification
+CNV non-missing fraction (axis-flow)	0.210	fraction of rows	dependency-gene copy number availability	axis-flow source verification
+Anchor-scan tier counts	13 / 2 / 431	candidates	Tier 1 / Tier 2 / Tier 3 (source-verified)	candidate tiers
+Pan-essential penalty hits	9733 / 1314	hits	non-common-essential vs common-essential hits; penalty 1.0 vs 0.25	driver-context scan
+Machine-vs-Blueprint adjusted-FDR hits	1	candidate	ARID1B only; branch closed with no novel generalizable target	independent validation

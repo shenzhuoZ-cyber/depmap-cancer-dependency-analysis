@@ -1,0 +1,20 @@
+cohort	group	n	definition	source
+ARID1A status (all Model.csv records)	loss	175	baseline LOF mutation evidence	5.ARID1A/phase1-2/2.ARID1A kind/tables/arid1a_status_counts.csv
+ARID1A status (all Model.csv records)	WT	1149	strict wild type	5.ARID1A/phase1-2/2.ARID1A kind/tables/arid1a_status_counts.csv
+ARID1A status (all Model.csv records)	ambiguous	390	missense/in-frame/unknown only	5.ARID1A/phase1-2/2.ARID1A kind/tables/arid1a_status_counts.csv
+ARID1A status (all Model.csv records)	missing	440	no usable mutation data	5.ARID1A/phase1-2/2.ARID1A kind/tables/arid1a_status_counts.csv
+ARID1A case study (phase-3 final)	loss	126	loss with complete status + CRISPR + lineage	5.ARID1A/phase3/phase3_qc_summary.csv
+ARID1A case study (phase-3 final)	WT	703	strict WT with complete status + CRISPR + lineage	5.ARID1A/phase3/phase3_qc_summary.csv
+ARID1A case study (phase-3 final)	total	829	analysis cohort	5.ARID1A/phase3/phase3_qc_summary.csv
+Mutation-anchor scan	high-priority mutation records	7348	records passing the five-layer strict filter	4.step1/mutation_anchor_results/driver_context_dependency_scan/reports/scan_qc_summary.csv
+Mutation-anchor scan	models with anchors	1043	models carrying >=1 high-priority anchor	4.step1/mutation_anchor_results/driver_context_dependency_scan/reports/scan_qc_summary.csv
+Mutation-anchor scan	anchor features	1233	distinct anchor features	4.step1/mutation_anchor_results/driver_context_dependency_scan/reports/scan_qc_summary.csv
+Mutation-anchor scan	tested anchor features	109	anchors with MUT n >= 5	4.step1/mutation_anchor_results/driver_context_dependency_scan/reports/scan_qc_summary.csv
+Mutation-anchor scan	tested pathway features	6	pathway-level alteration features	4.step1/mutation_anchor_results/driver_context_dependency_scan/reports/scan_qc_summary.csv
+MSI -> WRN (phase-1 initial)	MSI	75	MSI-positive models with CRISPR data	1.phase1_outputs/00_qc/run_manifest.json
+MSI -> WRN (phase-1 initial)	non-MSI/MSS proxy	1133	all other CRISPR models (proxy; not confirmed MSS)	1.phase1_outputs/00_qc/run_manifest.json
+IDH2 -> WRN (corrected audit)	IDH2 mut (raw)	11	IDH2 functional-mut models with WRN data	4.step1/idh2_wrn_msi_confounding_outputs/06_WRN_dependency_raw_effect.csv
+IDH2 -> WRN (corrected audit)	IDH2 mut (after MSI removal)	6	after remove_direct_MSI filter	4.step1/idh2_wrn_msi_confounding_outputs/07_WRN_dependency_after_MSI_filtering.csv
+IDH2 -> WRN (corrected audit)	IDH2 mut (MSI/MMR/hypermut removal)	3	after remove_MSI_or_MMR_or_hypermut filter	4.step1/idh2_wrn_msi_confounding_outputs/07_WRN_dependency_after_MSI_filtering.csv
+BRCA2 -> TIMM17A	BRCA2 LOF (raw)	29	BRCA2 LOF models with TIMM17A data	4.step1/brca2_lof_timm17a_outputs/05_BRCA2_TIMM17A_after_MSI_filtering.csv
+BRCA2 -> TIMM17A	BRCA2 LOF (after MSI removal)	12	after remove_direct_MSI filter	4.step1/brca2_lof_timm17a_outputs/05_BRCA2_TIMM17A_after_MSI_filtering.csv

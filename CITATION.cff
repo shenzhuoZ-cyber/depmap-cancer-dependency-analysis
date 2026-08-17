@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Genotype-Associated Cancer Dependencies in DepMap"
+type: software
+abstract: >-
+  Independent secondary computational analysis of public DepMap cancer
+  dependency data, evaluating genotype-associated selective dependencies with
+  lineage and molecular confounder control, effect sizes, multiple-testing
+  correction, sensitivity analysis, and explicit negative results.
+authors:
+  - family-names: "Shen"
+    given-names: "Zhuo"
+keywords:
+  - cancer dependency
+  - DepMap
+  - CRISPR gene effect
+  - lineage confounding
+  - ARID1A
+license: MIT
+date-released: "2026-08-17"
+repository-code: "https://github.com/shenzhuoZ-cyber/depmap-cancer-dependency-analysis"
+notes: >-
+  ORCID is omitted because no ORCID was provided. DOI, journal, and publication
+  fields are omitted because they cannot be derived from existing information.
+  The repository-code value is the intended public GitHub location and should be
+  checked after the GitHub repository is created. This is an independent
+  secondary analysis and is not an official DepMap or Broad Institute product.
+  DepMap data used in this analysis retain their original terms of use.
